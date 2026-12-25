@@ -1,4 +1,18 @@
-## Hi there 👋 
+### Hi there 👋 I'm Oudom
+**Everyone can call me NOAH**
+
+Software Engineering student at **CADT** (Phnom Penh) building foundations in C, discrete math, linear algebra, and clean problem-solving.
+
+- 🔭 **Working on:** Class projects, C programming exercises, and side builds
+- 🌱 **Learning:** Algorithms, data structures, and software engineering fundamentals
+- 🎮 **Outside code:** PC gaming (FPS/competitive), distance running, football, and badminton
+- 🎨 **Creative side:** Posters, edits, and short-form content in Canva & CapCut
+- 📫 **Reach me:** Open to study chats, project collabs, and feedback
+
+<!-- Optional badges / stats — swap in your real links if you want them -->
+<!--
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=notnoahh99&show_icons=true&theme=tokyonight)
+-->
 
 
 <!--
